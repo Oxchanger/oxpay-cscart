@@ -1,0 +1,57 @@
+msgid ""
+msgstr "Project-Id-Version: tygh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: English\n"
+"Language: en_US"
+
+msgctxt "Addons::name::oxpay"
+msgid "OxPay Crypto Payment Gateway"
+msgstr "OxPay Crypto Payment Gateway"
+
+msgctxt "Addons::description::oxpay"
+msgid "Accept USDT (TRC-20, TON, BEP-20, Polygon, Arbitrum, Base, ERC-20), USDC, TON, SOL, and BTC via OxPay / OxWallet with 0.5% flat fee and Non-Custodial or Custodial settlement."
+msgstr "Accept USDT (TRC-20, TON, BEP-20, Polygon, Arbitrum, Base, ERC-20), USDC, TON, SOL, and BTC via OxPay / OxWallet with 0.5% flat fee and Non-Custodial or Custodial settlement."
+
+msgctxt "Languages::oxpay.api_url"
+msgid "OxPay API Base URL"
+msgstr "OxPay API Base URL"
+
+msgctxt "Languages::oxpay.api_url_desc"
+msgid "Default: https://oxwallet.app"
+msgstr "Default: https://oxwallet.app"
+
+msgctxt "Languages::oxpay.api_key"
+msgid "OxPay API Key (X-OxPay-Key)"
+msgstr "OxPay API Key (X-OxPay-Key)"
+
+msgctxt "Languages::oxpay.api_key_desc"
+msgid "Paste your Live (oxp_live_...) or Sandbox (oxp_test_...) API key from https://oxwallet.app/#oxpay"
+msgstr "Paste your Live (oxp_live_...) or Sandbox (oxp_test_...) API key from https://oxwallet.app/#oxpay"
+
+msgctxt "Languages::oxpay.webhook_secret"
+msgid "Webhook Secret (HMAC-SHA256)"
+msgstr "Webhook Secret (HMAC-SHA256)"
+
+msgctxt "Languages::oxpay.webhook_secret_desc"
+msgid "Configure your OxPay Webhook URL to:"
+msgstr "Configure your OxPay Webhook URL to:"
+
+msgctxt "Languages::oxpay.custody_mode"
+msgid "Custody Mode"
+msgstr "Custody Mode"
+
+msgctxt "Languages::oxpay.custody_mode_desc"
+msgid "Select Non-Custodial for direct merchant wallet settlement or Custodial for the OxPay Merchant Vault."
+msgstr "Select Non-Custodial for direct merchant wallet settlement or Custodial for the OxPay Merchant Vault."
+
+msgctxt "Languages::oxpay.custody_default"
+msgid "Use Store Default"
+msgstr "Use Store Default"
+
+msgctxt "Languages::oxpay.custody_non_custodial"
+msgid "Non-Custodial (Direct to Merchant Wallet)"
+msgstr "Non-Custodial (Direct to Merchant Wallet)"
+
+msgctxt "Languages::oxpay.custody_custodial"
+msgid "Custodial (OxPay Merchant Vault)"
+msgstr "Custodial (OxPay Merchant Vault)"

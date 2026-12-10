@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<addon scheme="3.0">
+    <id>oxpay</id>
+    <version>1.0.0</version>
+    <priority>4200</priority>
+    <position>0</position>
+    <status>active</status>
+    <default_language>en</default_language>
+    <supplier>OxWallet / OxLabs</supplier>
+    <supplier_link>https://oxwallet.app/oxpay</supplier_link>
+    <compatibility>
+        <core_version>
+            <min>4.10.0</min>
+        </core_version>
+    </compatibility>
+    <functions>
+        <item for="install">fn_oxpay_install</item>
+        <item for="uninstall">fn_oxpay_uninstall</item>
+    </functions>
+</addon>
