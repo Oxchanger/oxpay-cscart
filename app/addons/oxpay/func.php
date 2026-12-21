@@ -200,7 +200,7 @@ function fn_oxpay_verify_hmac($raw_body, $timestamp, $signature, $webhook_secret
 {
     $secret = trim((string) $webhook_secret);
     if ($secret === '') {
-        return true;
+        return false;
     }
     if ($timestamp === '' || $signature === '') {
         return false;
